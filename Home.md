@@ -4,4 +4,4 @@ Welcome to the probot-arborist wiki!
 
 * [Info on creating GitHub Integration](https://github.com/probot/github-integration)
 
-* [Example Probot Plugin](https://github.com/probot/stale)
+* [Example Probot App](https://github.com/probot/stale)
